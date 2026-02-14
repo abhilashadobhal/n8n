@@ -1,0 +1,32 @@
+Business Automation - Automating repetative task through tools or software
+It saves time ,Reduces errors,Scales easily, Free humans for important tasks
+AI Integration- AI automation (Static workflows(set of rules or instructions ,steps which you execute in a fixed order)for a task) to dynamic by integrating (AI)llm to Business automation)
+Start   ----- categorize--------FWD-------ticket-------Replying mails
+steps are nodes and connections are edges
+Linear,Parallel,Conditional branching(True or false or loops)
+
+n8n is a tool to automate workflow(connect with gmail to read mails or send)
+it support thirdparty integratation
+Agentic /LLM workflows
+visual editor-----nocode tool
+
+Competititors of n8n
+zapier-----used by non tech team 
+make.com----more visual than n8n,less powerful agentic agents
+Power automate------Microsoft.......office,outlook,integration
+
+steps/nodes
+connections/edges
+dataformat-Json(universal language),python dict{} key value pair
+
+n8n.io
+14days trial
+after that n8n docs for local use
+first download docker desktop
+all commands ----cmd
+
+editor
+first node is triggered node(manual trigger)
+
+
+
